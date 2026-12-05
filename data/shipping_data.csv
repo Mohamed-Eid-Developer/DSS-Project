@@ -1,0 +1,5 @@
+Company,Shipping_Cost,Delivery_Time,Damage_Rate,Geographical_Coverage,Collection_Time
+Company A,55,3,2.5,80,3
+Company B,75,1.5,1,90,2
+Company C,60,2,1.5,95,1.5
+Company D,45,4,3,70,4.5
