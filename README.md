@@ -4,21 +4,22 @@
 
 ## Compare. Analyze. Choose the Best Shipping Partner.
 
-<img src="Interface.jpg" alt="NEXUS Dashboard" width="100%" /><br/><img src="https://cdn.simpleicons.org/python/3776AB" height="55" alt="Python" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="55" alt="Streamlit" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/numpy/013243" height="55" alt="NumPy" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/pandas/150458" height="55" alt="Pandas" />
-&nbsp;&nbsp;&nbsp;
-<img src="https://cdn.simpleicons.org/plotly/3F4F75" height="55" alt="Plotly" /></div>
+<img src="Interface.jpg" alt="NEXUS Dashboard" width="100%" /><br/>
+<p align="center">
+  <img src="https://cdn.simpleicons.org/python/3776AB" height="45" alt="Python" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="45" alt="Streamlit" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/numpy/013243" height="45" alt="NumPy" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/150458" height="45" alt="Pandas" />&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/plotly/3F4F75" height="45" alt="Plotly" />
+</p>
 
 ## 📌 About The Project
 
 NEXUS is an interactive decision-support dashboard designed to evaluate and rank shipping companies using Multi-Criteria Decision Making (MCDM).
 
 It combines AHP and TOPSIS methodologies to help users identify the most suitable shipping provider based on multiple business criteria.
+
+Web Application : https://dss-project-h43jyci8jf3bbxkpl29mov.streamlit.app/
 
 ## ✨ Key Features
 
