@@ -1,46 +1,126 @@
-# NEXUS — Shipping Decision Intelligence
+# <div align="center">NEXUS
 
-A Streamlit decision-support dashboard for comparing shipping providers using AHP and TOPSIS.
+## Shipping Decision Intelligence
 
-## Project structure
+## Compare. Analyze. Choose the Best Shipping Partner.
 
-```text
-NEXUS/
-├── app.py
-├── requirements.txt
-├── README.md
-├── .gitignore
-├── .streamlit/
-│   └── config.toml
-└── src/
-    ├── __init__.py
-    └── algorithms.py
+<img src="Interface.jpg" alt="NEXUS Dashboard" width="100%" /><br/><img src="https://cdn.simpleicons.org/python/3776AB" height="55" alt="Python" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="55" alt="Streamlit" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/numpy/013243" height="55" alt="NumPy" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/pandas/150458" height="55" alt="Pandas" />
+&nbsp;&nbsp;&nbsp;
+<img src="https://cdn.simpleicons.org/plotly/3F4F75" height="55" alt="Plotly" /></div>
+
+## 📌 About The Project
+
+NEXUS is an interactive decision-support dashboard designed to evaluate and rank shipping companies using Multi-Criteria Decision Making (MCDM).
+
+It combines AHP and TOPSIS methodologies to help users identify the most suitable shipping provider based on multiple business criteria.
+
+## ✨ Key Features
+
+- 📊 Interactive dashboard with ranking and performance insights.
+- 🏢 Shipping company data management.
+- 📁 CSV and Excel data import.
+- ⚖️ Custom criteria weighting using sliders and AHP comparisons.
+- 🧮 Automated TOPSIS ranking.
+- 📈 Sensitivity analysis to evaluate ranking stability.
+- 📄 Data and report export capabilities.
+- 📚 Methodology section explaining the decision-making process.
+
+## 🎯 Evaluation Criteria
+
+The system evaluates shipping providers based on five criteria:
+
+Criterion| Optimization
+Shipping Cost| Lower is better
+Delivery Time| Lower is better
+Returns & Damage| Lower is better
+Geographic Coverage| Higher is better
+COD Settlement| Lower is better
+
+## ⚙️ Methodology
+
+AHP (Analytic Hierarchy Process)
+
+Determines the relative importance of evaluation criteria through pairwise comparisons and consistency validation.
+
+TOPSIS (Technique for Order Preference by Similarity to Ideal Solution)
+
+Ranks shipping companies based on their performance across the weighted criteria and their distance from ideal solutions.
+
+## 🛠️ Tech Stack
+
+Technology| Purpose
+Python| Core programming language
+Streamlit| Interactive web interface
+NumPy| Numerical calculations
+Pandas| Data processing
+Plotly| Data visualization
+OpenPyXL| Excel file handling
+ReportLab| PDF report generation (optional)
+
+## 🚀 Getting Started
+
+1. Clone the repository
+```
+git clone https://github.com/<your-username>/<your-repository>.git
+cd <your-repository>
 ```
 
-## Run locally
-
-Python 3.11–3.13 is recommended.
-
-```bash
+2. Create a virtual environment
+```
 python -m venv .venv
-# Windows: .venv\Scripts\activate
-# macOS/Linux: source .venv/bin/activate
+```
+
+3. Activate the environment
+```
+Windows:
+
+.venv\Scripts\activate
+
+macOS / Linux:
+
+source .venv/bin/activate
+```
+
+4. Install dependencies
+```
 pip install -r requirements.txt
+```
+
+5. Run the application
+```
 streamlit run app.py
 ```
 
-## Deploy a shareable public link with Streamlit Community Cloud
+## 📂 Project Structure
 
-1. Create a GitHub repository and upload the **contents of this folder** to its root.
-2. Visit https://share.streamlit.io and sign in with GitHub.
-3. Choose **Create app**, select the repository and branch, and set the main file path to `app.py`.
-4. Deploy. Streamlit Community Cloud will create a URL ending in `streamlit.app`.
-5. In the app's Sharing settings, choose public access if you want anyone with the link to open it.
+NEXUS/
+│
+├── app.py
+├── requirements.txt
+├── run.bat
+├── README.md
+│
+├── src/
+│   ├── init.py
+│   └── algorithms.py
+│
+└── dashboard.png
 
-The Streamlit Cloud deployment must use `app.py` at the repository root. Keep `src/algorithms.py` and `src/__init__.py` in the `src` folder so the import `from src.algorithms import ...` resolves.
+## 🔮 Future Improvements
 
-## Notes
+- Database integration for persistent data storage.
+- Customizable evaluation criteria.
+- Additional decision-making algorithms.
+- Advanced reporting and analytics.
 
-- Do not upload private credentials or `.streamlit/secrets.toml` to GitHub.
-- Uploaded CSV/Excel data is handled in the app session and is not bundled in this deployment package.
-- This is a student/project demonstration deployment; review privacy and data handling before uploading real customer or commercially sensitive information.
+---
+
+<div align="center">NEXUS — Turning Data into Smarter Decisions.
+
+</div>
