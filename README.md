@@ -19,6 +19,8 @@ NEXUS is an interactive decision-support dashboard designed to evaluate and rank
 
 It combines AHP and TOPSIS methodologies to help users identify the most suitable shipping provider based on multiple business criteria.
 
+Web Application : https://dss-project-h43jyci8jf3bbxkpl29mov.streamlit.app/
+
 ## ✨ Key Features
 
 - 📊 Interactive dashboard with ranking and performance insights.
